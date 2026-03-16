@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Study Planner</title>
+
+<link rel="stylesheet" href="task5.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📚 Study Planner</h1>
+
+<button onclick="toggleDark()">🌙</button>
+
+</header>
+
+<nav>
+
+<button onclick="showSection('tasks')">Tasks</button>
+<button onclick="showSection('timer')">Pomodoro</button>
+<button onclick="showSection('dashboard')">Dashboard</button>
+<button onclick="showSection('calendar')">Calendar</button>
+
+</nav>
+
+<div class="container">
+
+<!-- TASKS -->
+
+<section id="tasks" class="active">
+
+<h2>Study Tasks</h2>
+
+<div class="input-area">
+
+<input type="text" id="taskInput" placeholder="Enter study task">
+
+<button onclick="addTask()">Add</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+<h3>Progress</h3>
+
+<div class="progress-bar">
+
+<div id="progressFill"></div>
+
+</div>
+
+</section>
+
+
+<!-- TIMER -->
+
+<section id="timer">
+
+<h2>Pomodoro Timer</h2>
+
+<div class="timer">
+
+<div id="time">25:00</div>
+
+<button onclick="startTimer()">Start</button>
+<button onclick="resetTimer()">Reset</button>
+
+</div>
+
+</section>
+
+
+<!-- DASHBOARD -->
+
+<section id="dashboard">
+
+<h2>Study Dashboard</h2>
+
+<div class="cards">
+
+<div class="card">
+Total Tasks
+<h3 id="totalTasks">0</h3>
+</div>
+
+<div class="card">
+Completed
+<h3 id="completedTasks">0</h3>
+</div>
+
+<div class="card">
+Pending
+<h3 id="pendingTasks">0</h3>
+</div>
+
+</div>
+
+<canvas id="studyChart"></canvas>
+
+<h3>Weekly Study Analytics</h3>
+
+<canvas id="weeklyChart"></canvas>
+
+</section>
+
+
+<!-- CALENDAR -->
+
+<section id="calendar">
+
+<h2>Study Calendar</h2>
+
+<div id="calendarView"></div>
+
+</section>
+
+</div>
+
+
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+<div class="shape shape3"></div>
+
+<script src="task5.js"></script>
+
+</body>
+</html>

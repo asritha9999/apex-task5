@@ -1,0 +1,213 @@
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:linear-gradient(-45deg,#667eea,#764ba2,#6dd5ed,#2193b0);
+background-size:400% 400%;
+animation:gradientMove 10s ease infinite;
+min-height:100vh;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+header{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:white;
+}
+
+nav{
+text-align:center;
+margin:10px;
+}
+
+nav button{
+padding:10px 15px;
+margin:5px;
+background:#4f46e5;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.container{
+width:80%;
+margin:40px auto;
+padding:30px;
+border-radius:20px;
+background:rgba(255,255,255,0.25);
+backdrop-filter:blur(10px);
+box-shadow:0 10px 40px rgba(0,0,0,0.2);
+}
+
+section.active{
+display:block;
+}
+
+.input-area{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+input{
+flex:1;
+padding:10px;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+display:flex;
+justify-content:space-between;
+background:#eef2ff;
+padding:10px;
+margin-bottom:10px;
+}
+
+.completed{
+text-decoration:line-through;
+color:gray;
+}
+
+.progress-bar{
+height:20px;
+background:#ddd;
+}
+
+#progressFill{
+height:100%;
+width:0%;
+background:green;
+}
+
+.timer{
+text-align:center;
+}
+
+#time{
+font-size:40px;
+margin:20px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+margin-bottom:20px;
+}
+.dark{
+background:#111;
+color:white;
+}
+
+.dark .container{
+background:rgba(0,0,0,0.4);
+}
+
+.dark .card{
+background:#1f1f1f;
+}
+
+.card{
+flex:1;
+background:#eef2ff;
+padding:20px;
+text-align:center;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+button{
+background:#4f46e5;
+color:white;
+border:none;
+padding:10px 16px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+section{
+display:none;
+animation:fade 0.4s ease;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.shape{
+position:absolute;
+border-radius:50%;
+background:rgba(255,255,255,0.3);
+animation:float 8s infinite ease-in-out;
+}
+
+.shape1{
+width:200px;
+height:200px;
+top:60px;
+left:60px;
+}
+
+.shape2{
+width:150px;
+height:150px;
+bottom:80px;
+right:120px;
+}
+
+.shape3{
+width:120px;
+height:120px;
+top:300px;
+right:300px;
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0px);}
+}
+
+#calendarView{
+max-width:800px;
+margin:20px auto;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+#studyChart{
+width:300px;
+height:300px;
+margin:20px auto;
+display:block;
+}
+
+#weeklyChart{
+width:600px;
+height:300px;
+margin:30px auto;
+display:block;
+}
+canvas{
+max-width:100%;
+}
